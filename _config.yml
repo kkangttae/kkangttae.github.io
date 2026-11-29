@@ -3,17 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Taegyeong
+first_name: Taekyung
 middle_name:
 last_name: Kang
 contact_note: >
   The best way to reach me is via email or GitHub.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal academic and portfolio website of Taegyeong Kang (강태경), Computer Science and Engineering student at Hankuk University of Foreign Studies.
+  Personal academic and portfolio website of Taekyung Kang (강태경), Computer Science and Engineering student at Hankuk University of Foreign Studies.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Taegyeong Kang, 강태경, HUFS, Computer Science, Autonomous Driving, Trajectory Prediction, Embedded Systems, MLOps
+keywords: taekyung Kang, 강태경, HUFS, Computer Science
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -135,7 +135,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Taegyeong Kang # blog_name will be displayed in your blog page
+blog_name: taekyung Kang # blog_name will be displayed in your blog page
 blog_description: Notes on autonomous driving, embedded systems, and GPU infrastructure
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
@@ -350,7 +350,7 @@ display_categories: ["research", "projects"] # these categories will be displaye
 
 scholar:
   last_name: [Kang]
-  first_name: [Taegyeong, T.]
+  first_name: [taekyung, T.]
 
   style: apa
   locale: en
