@@ -29,12 +29,6 @@ latest_posts:
 
 Hi, I'm **Taegyeong Kang (강태경)**, an undergraduate student in the Department of Computer Science and Engineering at [Hankuk University of Foreign Studies (HUFS)](https://www.hufs.ac.kr/).
 
-I currently serve as an **Undergraduate Server Management Teaching Assistant** in the Department of Computer Science and Engineering, administering Linux accounts, storage quotas, Conda environments, and Slurm job scheduling on our undergraduate GPU cluster (NVIDIA RTX A5000 / Ada nodes).
 
-My research and engineering interests lie at the intersection of intelligent mobility and systems:
-
-- **Autonomous Driving Trajectory Prediction**: Multi-modal motion forecasting, driving-style-adaptive and environment-aware gating models, Mixture of Experts (MoE), and polynomial/KAN-based trajectory representations.
-- **Automotive Embedded Systems & Physical AI**: Software-Defined Vehicles (SDV), STM32/FreeRTOS embedded control pipelines, and CAN communication bus architectures.
-- **High-Performance Infrastructure & MLOps**: Slurm cluster administration, GPU workload scheduling, and reproducible training/evaluation pipelines.
 
 Feel free to explore my [projects](/projects/), [CV](/cv/), and [GitHub](https://github.com/kkangttae), or reach out via email!
